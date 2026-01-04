@@ -7,6 +7,9 @@ using System.Threading.Tasks;
 
 namespace LabOdev2 {
     public class Kiralama {
+        public int Id { get; set; }
+        public int KisiId { get; set; }
+        public int FilmId { get; set; }
         public Kisi Kiralayan { get; set; }
         public Film KiralananFilm { get; set; }
         public DateTime AlimTarihi { get; set; }

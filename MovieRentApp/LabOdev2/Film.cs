@@ -6,6 +6,7 @@ using System.Threading.Tasks;
 
 namespace LabOdev2 {
     public class Film {
+        public int Id { get; set; }
         public string Ad { get; set; }
         public string Dil { get; set; }
         public string Sure { get; set; }
